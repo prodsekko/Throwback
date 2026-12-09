@@ -1,0 +1,1993 @@
+{
+ "format": "throwback-factory-presets",
+ "version": 1,
+ "presets": [
+  {
+   "name": "Grandpa Lead",
+   "category": "Aged & Vintage",
+   "source": "Lead",
+   "intensity": "Subtle",
+   "description": "Lead limpio envejecido, cálido y apenas inestable, sin perder la melodía",
+   "params": {
+    "amount": 0.3,
+    "backifier": 0.45,
+    "mix": 0.35,
+    "blur": 0.15,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "aging": 0.7,
+    "saturation": 0.6,
+    "pitchInst": 0.3,
+    "temporal": 0.15,
+    "digital": 0.1,
+    "maxGens": 4
+   }
+  },
+  {
+   "name": "Vintage Kiss",
+   "category": "Aged & Vintage",
+   "source": "Keys",
+   "intensity": "Subtle",
+   "description": "Teclados con menos brillo y más cuerpo, como grabados en los 70",
+   "params": {
+    "amount": 0.35,
+    "backifier": 0.4,
+    "mix": 0.4,
+    "blur": 0.2,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "aging": 0.65,
+    "saturation": 0.55,
+    "pitchInst": 0.25,
+    "temporal": 0.1,
+    "digital": 0.05
+   }
+  },
+  {
+   "name": "Dusty Sample",
+   "category": "Aged & Vintage",
+   "source": "Sample",
+   "intensity": "Medium",
+   "description": "Polvo y calidez para un sample completo, con recuerdos muy discretos",
+   "params": {
+    "amount": 0.3,
+    "backifier": 0.55,
+    "mix": 0.4,
+    "profile": "WARM",
+    "aging": 0.7,
+    "saturation": 0.5,
+    "temporal": 0.25,
+    "digital": 0.3,
+    "memSize": 0.6
+   }
+  },
+  {
+   "name": "Sunday Morning Record",
+   "category": "Aged & Vintage",
+   "source": "Sample",
+   "intensity": "Medium",
+   "description": "Tono de disco de soul viejo: agudos suaves y saturación cálida",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.5,
+    "mix": 0.45,
+    "blur": 0.2,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "aging": 0.75,
+    "saturation": 0.7,
+    "pitchInst": 0.35,
+    "lowCut": 0.15,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Faded Photograph",
+   "category": "Aged & Vintage",
+   "source": "Any",
+   "intensity": "Subtle",
+   "description": "El más leve de todos: solo pierde brillo y gana calidez",
+   "params": {
+    "amount": 0.2,
+    "backifier": 0.3,
+    "mix": 0.25,
+    "blur": 0.1,
+    "profile": "WARM",
+    "aging": 0.6,
+    "saturation": 0.35,
+    "pitchInst": 0.1,
+    "temporal": 0,
+    "digital": 0,
+    "maxGens": 2
+   }
+  },
+  {
+   "name": "Attic Find",
+   "category": "Aged & Vintage",
+   "source": "Sample",
+   "intensity": "Strong",
+   "description": "Como un loop encontrado en una cinta del desván: desgaste claro",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.75,
+    "mix": 0.6,
+    "profile": "WARM",
+    "aging": 0.8,
+    "saturation": 0.6,
+    "pitchInst": 0.5,
+    "temporal": 0.45,
+    "digital": 0.35,
+    "maxGens": 8
+   }
+  },
+  {
+   "name": "Granny's Radio",
+   "category": "Aged & Vintage",
+   "source": "Vocal / lead",
+   "intensity": "Strong",
+   "description": "Radio de válvulas: sonido estrecho, saturado y algo inestable",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.7,
+    "mix": 0.65,
+    "blur": 0.1,
+    "profile": "CUSTOM",
+    "aging": 0.85,
+    "saturation": 0.75,
+    "pitchInst": 0.45,
+    "temporal": 0.2,
+    "digital": 0.25,
+    "lowCut": 0.75,
+    "outGain": -2
+   }
+  },
+  {
+   "name": "Sepia Strings",
+   "category": "Aged & Vintage",
+   "source": "Strings / pad",
+   "intensity": "Medium",
+   "description": "Cuerdas y pads apagados y cálidos con ecos lejanos",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.5,
+    "mix": 0.5,
+    "blur": 0.45,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "aging": 0.7,
+    "saturation": 0.4,
+    "pitchInst": 0.35,
+    "memSize": 0.75
+   }
+  },
+  {
+   "name": "Velvet Dust",
+   "category": "Aged & Vintage",
+   "source": "Drums",
+   "intensity": "Subtle",
+   "description": "Calidez y transitorios suavizados para baterías y loops",
+   "params": {
+    "amount": 0.25,
+    "backifier": 0.4,
+    "mix": 0.3,
+    "blur": 0.1,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "aging": 0.75,
+    "saturation": 0.55,
+    "pitchInst": 0.05,
+    "temporal": 0.1,
+    "memSize": 0.3,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Yesterday's Mix",
+   "category": "Aged & Vintage",
+   "source": "Mix",
+   "intensity": "Subtle",
+   "description": "Para el bus de mezcla: envejecimiento global muy controlado",
+   "params": {
+    "amount": 0.15,
+    "backifier": 0.3,
+    "mix": 0.2,
+    "blur": 0.15,
+    "profile": "WARM",
+    "aging": 0.55,
+    "saturation": 0.45,
+    "pitchInst": 0.15,
+    "temporal": 0.05,
+    "digital": 0.05,
+    "maxVoices": 2,
+    "maxGens": 3
+   }
+  },
+  {
+   "name": "Ghostbuster",
+   "category": "Ghost & Memory",
+   "source": "Piano",
+   "intensity": "Medium",
+   "description": "Notas fantasma que permanecen después de tocar",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.4,
+    "mix": 0.55,
+    "blur": 0.45,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "aging": 0.55,
+    "pitchInst": 0.4,
+    "memSize": 0.6,
+    "maxVoices": 5
+   }
+  },
+  {
+   "name": "Memory Trail",
+   "category": "Ghost & Memory",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "Ecos rítmicos que se desgastan un poco más en cada repetición",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.55,
+    "mix": 0.5,
+    "blur": 0.2,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "syncMode": "SYNC",
+    "division": "1/8",
+    "maxGens": 8,
+    "memSize": 0.35
+   }
+  },
+  {
+   "name": "Forgotten Totem",
+   "category": "Ghost & Memory",
+   "source": "Keys / lead",
+   "intensity": "Medium",
+   "description": "Fragmentos que vuelven compases después, casi irreconocibles",
+   "params": {
+    "amount": 0.35,
+    "backifier": 0.7,
+    "mix": 0.5,
+    "blur": 0.35,
+    "profile": "DREAMY",
+    "aging": 0.7,
+    "pitchInst": 0.55,
+    "temporal": 0.3,
+    "maxGens": 9,
+    "memSize": 0.55
+   }
+  },
+  {
+   "name": "Second Voice",
+   "category": "Ghost & Memory",
+   "source": "Vocal",
+   "intensity": "Medium",
+   "description": "Una capa fantasma responde a la voz como un coro lejano",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.45,
+    "mix": 0.5,
+    "blur": 0.5,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "pitchInst": 0.45,
+    "memSize": 0.7,
+    "width": 1.4
+   }
+  },
+  {
+   "name": "Echoes Upstairs",
+   "category": "Ghost & Memory",
+   "source": "Any",
+   "intensity": "Subtle",
+   "description": "Ecos apagados, como oídos desde otra habitación",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.5,
+    "mix": 0.35,
+    "blur": 0.3,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.9,
+    "saturation": 0.2,
+    "pitchInst": 0.15,
+    "temporal": 0.05,
+    "digital": 0,
+    "lowCut": 0.3
+   }
+  },
+  {
+   "name": "Haunted Loop",
+   "category": "Ghost & Memory",
+   "source": "Loop",
+   "intensity": "Strong",
+   "description": "Cada vuelta del loop trae recuerdos de una generación más vieja",
+   "params": {
+    "amount": 0.7,
+    "backifier": 0.7,
+    "mix": 0.6,
+    "blur": 0.3,
+    "profile": "WARM",
+    "maxGens": 10,
+    "maxMemories": 12,
+    "aging": 0.7,
+    "saturation": 0.5,
+    "pitchInst": 0.5,
+    "temporal": 0.4
+   }
+  },
+  {
+   "name": "Déjà Vu",
+   "category": "Ghost & Memory",
+   "source": "Melodies",
+   "intensity": "Subtle",
+   "description": "Repite una frase 2–4 compases después, casi idéntica",
+   "params": {
+    "amount": 0.3,
+    "backifier": 0.2,
+    "mix": 0.45,
+    "blur": 0.1,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "syncMode": "SYNC",
+    "division": "1/4",
+    "humanize": 0.05,
+    "randomness": 0.1,
+    "memSize": 0.85,
+    "maxGens": 2
+   }
+  },
+  {
+   "name": "Whisper Back",
+   "category": "Ghost & Memory",
+   "source": "Vocal / pad",
+   "intensity": "Subtle",
+   "description": "Fantasmas muy bajos que solo se notan cuando la fuente se calla",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.4,
+    "mix": 0.25,
+    "blur": 0.6,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "aging": 0.6,
+    "pitchInst": 0.35,
+    "memSize": 0.6
+   }
+  },
+  {
+   "name": "Old Letters",
+   "category": "Ghost & Memory",
+   "source": "Keys / guitar",
+   "intensity": "Medium",
+   "description": "Recuerdos largos y lentos con algo de pitch drift, nostálgicos",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.55,
+    "mix": 0.5,
+    "blur": 0.4,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "memSize": 0.9,
+    "pitchInst": 0.65,
+    "aging": 0.6,
+    "dynDrift": 0.2
+   }
+  },
+  {
+   "name": "Afterimage",
+   "category": "Ghost & Memory",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "El recuerdo sigue sonando largo rato tras cortar el audio",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.45,
+    "mix": 0.5,
+    "blur": 0.6,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "memSize": 0.8,
+    "maxVoices": 6,
+    "pitchInst": 0.4
+   }
+  },
+  {
+   "name": "Dream Memory",
+   "category": "Dreamy & Atmospheric",
+   "source": "Pad / sample",
+   "intensity": "Medium",
+   "description": "Textura difusa llena de fragmentos del audio",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.45,
+    "mix": 0.55,
+    "blur": 0.65,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "memSize": 0.6,
+    "maxVoices": 6,
+    "pitchInst": 0.5
+   }
+  },
+  {
+   "name": "Clouded Keys",
+   "category": "Dreamy & Atmospheric",
+   "source": "Keys",
+   "intensity": "Subtle",
+   "description": "Teclas envueltas en niebla, con ataques suavizados",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.35,
+    "mix": 0.4,
+    "blur": 0.55,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "aging": 0.6,
+    "pitchInst": 0.3,
+    "saturation": 0.3
+   }
+  },
+  {
+   "name": "Distant Atmosphere",
+   "category": "Dreamy & Atmospheric",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Capa ambiental lejana que vive detrás de la fuente",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.55,
+    "mix": 0.6,
+    "blur": 0.85,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "memSize": 0.9,
+    "maxVoices": 7,
+    "aging": 0.8,
+    "width": 1.6
+   }
+  },
+  {
+   "name": "Morning Fog",
+   "category": "Dreamy & Atmospheric",
+   "source": "Pad",
+   "intensity": "Medium",
+   "description": "Mucho BLUR, ecos lentos y calidez: ambiente tranquilo",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.4,
+    "mix": 0.5,
+    "blur": 0.8,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "syncMode": "FREE",
+    "aging": 0.65,
+    "saturation": 0.4,
+    "pitchInst": 0.3
+   }
+  },
+  {
+   "name": "Underwater Memories",
+   "category": "Dreamy & Atmospheric",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Agudos muy apagados y ondulaciones lentas, como bajo el agua",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.75,
+    "mix": 0.6,
+    "blur": 0.6,
+    "profile": "CUSTOM",
+    "personality": "DREAMY",
+    "aging": 1.0,
+    "pitchInst": 0.85,
+    "saturation": 0.2,
+    "temporal": 0.1,
+    "digital": 0,
+    "dynDrift": 0.15
+   }
+  },
+  {
+   "name": "HalfAsleep",
+   "category": "Dreamy & Atmospheric",
+   "source": "Keys / guitar",
+   "intensity": "Medium",
+   "description": "Recuerdos estirados con wow lento, entre sueño y vigilia",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.5,
+    "mix": 0.5,
+    "blur": 0.55,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "pitchInst": 0.75,
+    "memSize": 0.75
+   }
+  },
+  {
+   "name": "Cathedral of Dust",
+   "category": "Dreamy & Atmospheric",
+   "source": "Pad / vocal",
+   "intensity": "Strong",
+   "description": "Superposición densa de fragmentos con cola muy larga",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.55,
+    "mix": 0.6,
+    "blur": 1.0,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "maxVoices": 8,
+    "maxMemories": 12,
+    "memSize": 0.8,
+    "width": 1.5,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Lullaby Box",
+   "category": "Dreamy & Atmospheric",
+   "source": "High melodies",
+   "intensity": "Medium",
+   "description": "Caja de música lejana: brillo frágil y wow suave",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.5,
+    "mix": 0.5,
+    "blur": 0.45,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.3,
+    "pitchInst": 0.6,
+    "saturation": 0.15,
+    "temporal": 0.05,
+    "digital": 0.35,
+    "lowCut": 0.45
+   }
+  },
+  {
+   "name": "Golden (s)Hour",
+   "category": "Dreamy & Atmospheric",
+   "source": "Pad",
+   "intensity": "Subtle",
+   "description": "Atmósfera cálida para pads y acordes, sin perder definición",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.3,
+    "mix": 0.4,
+    "blur": 0.45,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "aging": 0.5,
+    "saturation": 0.55,
+    "pitchInst": 0.25
+   }
+  },
+  {
+   "name": "Daydream drunk",
+   "category": "Dreamy & Atmospheric",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Convierte cualquier fuente en un pad sostenido de recuerdos",
+   "params": {
+    "amount": 0.9,
+    "backifier": 0.5,
+    "mix": 0.7,
+    "blur": 0.9,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "maxVoices": 8,
+    "memSize": 1.0,
+    "randomness": 0.6,
+    "width": 1.6,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "LaCassette",
+   "category": "Broken & Glitch",
+   "source": "Sample",
+   "intensity": "Strong",
+   "description": "Cinta dañada: irregularidades, pequeños cortes y desgaste",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.7,
+    "mix": 0.6,
+    "blur": 0.15,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "aging": 0.6,
+    "pitchInst": 0.6,
+    "temporal": 0.75,
+    "digital": 0.3,
+    "maxGens": 8
+   }
+  },
+  {
+   "name": "Digital Decay",
+   "category": "Broken & Glitch",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Bitcrush y bajada de sample rate que empeoran en cada generación",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.75,
+    "mix": 0.55,
+    "profile": "CUSTOM",
+    "aging": 0.3,
+    "pitchInst": 0.15,
+    "saturation": 0.3,
+    "temporal": 0.2,
+    "digital": 1.0,
+    "maxGens": 10
+   }
+  },
+  {
+   "name": "Glitch Memory",
+   "category": "Broken & Glitch",
+   "source": "Drums / vocal",
+   "intensity": "Experimental",
+   "description": "Fragmentos que saltan, se repiten y se cortan",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.7,
+    "mix": 0.65,
+    "blur": 0.05,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "division": "1/16",
+    "randomness": 0.8,
+    "temporal": 1.0,
+    "digital": 0.6,
+    "crossfade": 4
+   }
+  },
+  {
+   "name": "Skipping CD",
+   "category": "Broken & Glitch",
+   "source": "Loop",
+   "intensity": "Strong",
+   "description": "Saltos cortos sincronizados, como un CD rayado",
+   "params": {
+    "amount": 0.7,
+    "backifier": 0.55,
+    "mix": 0.65,
+    "blur": 0,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "division": "1/16",
+    "humanize": 0,
+    "randomness": 0.5,
+    "memSize": 0.25,
+    "temporal": 0.7,
+    "digital": 0.5,
+    "crossfade": 3
+   }
+  },
+  {
+   "name": "Dropout",
+   "category": "Broken & Glitch",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "Huecos y caídas de nivel puntuales, como cinta con fallos",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.6,
+    "mix": 0.5,
+    "profile": "CUSTOM",
+    "aging": 0.5,
+    "pitchInst": 0.3,
+    "saturation": 0.3,
+    "temporal": 1.0,
+    "digital": 0.1
+   }
+  },
+  {
+   "name": "Corrupted File",
+   "category": "Broken & Glitch",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Archivo corrupto: artefactos digitales muy marcados",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.9,
+    "mix": 0.6,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "temporal": 0.9,
+    "digital": 1.0,
+    "randomness": 0.8,
+    "maxGens": 12,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Stuck Needle",
+   "category": "Broken & Glitch",
+   "source": "Sample",
+   "intensity": "Strong",
+   "description": "Un fragmento corto repetido como una aguja atascada",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.45,
+    "mix": 0.6,
+    "blur": 0,
+    "profile": "WARM",
+    "personality": "UNSTABLE",
+    "division": "1/8",
+    "humanize": 0,
+    "randomness": 0.05,
+    "memSize": 0.15,
+    "saturation": 0.5
+   }
+  },
+  {
+   "name": "Low Battery",
+   "category": "Broken & Glitch",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Walkman sin pilas: el pitch cae y se recupera",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.6,
+    "mix": 0.6,
+    "blur": 0.1,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "pitchInst": 0.6,
+    "dynDrift": 0.85,
+    "saturation": 0.5,
+    "aging": 0.6
+   }
+  },
+  {
+   "name": "Static Bloom",
+   "category": "Broken & Glitch",
+   "source": "Keys / pad",
+   "intensity": "Subtle",
+   "description": "Textura digital muy sutil de sampler antiguo",
+   "params": {
+    "amount": 0.35,
+    "backifier": 0.35,
+    "mix": 0.35,
+    "blur": 0.3,
+    "profile": "CUSTOM",
+    "aging": 0.35,
+    "pitchInst": 0.15,
+    "saturation": 0.25,
+    "temporal": 0.05,
+    "digital": 0.55
+   }
+  },
+  {
+   "name": "Fractured Kick",
+   "category": "Broken & Glitch",
+   "source": "Drums",
+   "intensity": "Medium",
+   "description": "Rompe la batería con micro-desplazamientos sincronizados",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.45,
+    "mix": 0.5,
+    "blur": 0,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "division": "1/16",
+    "humanize": 0.15,
+    "memSize": 0.2,
+    "temporal": 0.6,
+    "digital": 0.25,
+    "crossfade": 3
+   }
+  },
+  {
+   "name": "Worn Underwear",
+   "category": "Tape & Magnetic",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "Cinta gastada: saturación, agudos apagados y flutter suave",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.55,
+    "mix": 0.5,
+    "blur": 0.2,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "aging": 0.75,
+    "saturation": 0.65,
+    "pitchInst": 0.55,
+    "temporal": 0.25,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Magnetic Dust",
+   "category": "Tape & Magnetic",
+   "source": "Mix / bus",
+   "intensity": "Subtle",
+   "description": "Una capa muy fina de carácter de cinta",
+   "params": {
+    "amount": 0.2,
+    "backifier": 0.3,
+    "mix": 0.2,
+    "blur": 0.1,
+    "profile": "WARM",
+    "aging": 0.55,
+    "saturation": 0.55,
+    "pitchInst": 0.35,
+    "temporal": 0,
+    "digital": 0,
+    "maxVoices": 2
+   }
+  },
+  {
+   "name": "Cassette Loop",
+   "category": "Tape & Magnetic",
+   "source": "Loop",
+   "intensity": "Medium",
+   "description": "Loop de casete con wow perceptible y ecos repetidos",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.55,
+    "mix": 0.55,
+    "blur": 0.15,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "pitchInst": 0.75,
+    "aging": 0.6,
+    "saturation": 0.5,
+    "memSize": 0.7
+   }
+  },
+  {
+   "name": "Reel to Reel",
+   "category": "Tape & Magnetic",
+   "source": "Drums / bus",
+   "intensity": "Subtle",
+   "description": "Saturación de bobina abierta, densa y cálida, sin inestabilidad",
+   "params": {
+    "amount": 0.25,
+    "backifier": 0.35,
+    "mix": 0.3,
+    "blur": 0.1,
+    "profile": "CUSTOM",
+    "aging": 0.35,
+    "saturation": 0.8,
+    "pitchInst": 0,
+    "temporal": 0,
+    "digital": 0,
+    "outGain": -1.5
+   }
+  },
+  {
+   "name": "Fourth Dub",
+   "category": "Tape & Magnetic",
+   "source": "Sample",
+   "intensity": "Strong",
+   "description": "Copia de copia: cuatro generaciones de desgaste acumulado",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.8,
+    "mix": 0.6,
+    "profile": "WARM",
+    "maxGens": 4,
+    "aging": 0.8,
+    "saturation": 0.6,
+    "pitchInst": 0.5,
+    "temporal": 0.35,
+    "digital": 0.2
+   }
+  },
+  {
+   "name": "Stretched Tape",
+   "category": "Tape & Magnetic",
+   "source": "Keys / lead",
+   "intensity": "Strong",
+   "description": "Cinta estirada: wow profundo y lento",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.65,
+    "mix": 0.55,
+    "blur": 0.2,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.55,
+    "pitchInst": 1.0,
+    "saturation": 0.4,
+    "temporal": 0.15,
+    "dynDrift": 0.25
+   }
+  },
+  {
+   "name": "Tape Echo Ghost",
+   "category": "Tape & Magnetic",
+   "source": "Vocal / lead",
+   "intensity": "Medium",
+   "description": "Eco de cinta en el que cada repetición está más degradada",
+   "params": {
+    "amount": 0.65,
+    "backifier": 0.6,
+    "mix": 0.5,
+    "blur": 0.25,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "syncMode": "SYNC",
+    "division": "1/8",
+    "maxGens": 10,
+    "memSize": 0.4,
+    "pitchInst": 0.45
+   }
+  },
+  {
+   "name": "Answering Machine",
+   "category": "Tape & Magnetic",
+   "source": "Vocal",
+   "intensity": "Strong",
+   "description": "Contestador: banda estrecha, cinta pequeña y compresión",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.75,
+    "mix": 0.65,
+    "blur": 0,
+    "profile": "CUSTOM",
+    "aging": 0.95,
+    "saturation": 0.8,
+    "pitchInst": 0.5,
+    "temporal": 0.35,
+    "digital": 0.4,
+    "lowCut": 0.9,
+    "width": 0.3,
+    "outGain": -2
+   }
+  },
+  {
+   "name": "Demagnetized",
+   "category": "Tape & Magnetic",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Cinta medio borrada: pierde agudos y cuerpo progresivamente",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.85,
+    "mix": 0.6,
+    "profile": "CUSTOM",
+    "aging": 1.0,
+    "saturation": 0.3,
+    "pitchInst": 0.4,
+    "temporal": 0.3,
+    "digital": 0.1,
+    "lowCut": 0.45,
+    "maxGens": 10
+   }
+  },
+  {
+   "name": "Ferric Warmth",
+   "category": "Tape & Magnetic",
+   "source": "Bass / drums",
+   "intensity": "Subtle",
+   "description": "Calidez de cinta tipo I sin ningún desgaste temporal",
+   "params": {
+    "amount": 0.25,
+    "backifier": 0.35,
+    "mix": 0.3,
+    "blur": 0.05,
+    "profile": "CUSTOM",
+    "aging": 0.45,
+    "saturation": 0.7,
+    "pitchInst": 0,
+    "temporal": 0,
+    "digital": 0,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Drifting misclick",
+   "category": "Pitch & Movement",
+   "source": "Lead",
+   "intensity": "Subtle",
+   "description": "Lead con un pitch drift sutil que crece con las generaciones",
+   "params": {
+    "amount": 0.35,
+    "backifier": 0.45,
+    "mix": 0.4,
+    "blur": 0.15,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.4,
+    "pitchInst": 0.55,
+    "saturation": 0.35,
+    "temporal": 0.05,
+    "digital": 0,
+    "maxGens": 8
+   }
+  },
+  {
+   "name": "Unstable Keys",
+   "category": "Pitch & Movement",
+   "source": "Keys",
+   "intensity": "Medium",
+   "description": "Wow y flutter claramente audibles en teclados",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.6,
+    "mix": 0.5,
+    "blur": 0.2,
+    "profile": "CUSTOM",
+    "aging": 0.45,
+    "pitchInst": 0.85,
+    "saturation": 0.35,
+    "temporal": 0.1,
+    "digital": 0
+   }
+  },
+  {
+   "name": "Warped Sample",
+   "category": "Pitch & Movement",
+   "source": "Sample",
+   "intensity": "Strong",
+   "description": "Sample combado, como un vinilo alabeado",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.7,
+    "mix": 0.6,
+    "blur": 0.15,
+    "profile": "CUSTOM",
+    "aging": 0.55,
+    "pitchInst": 1.0,
+    "saturation": 0.45,
+    "temporal": 0.2,
+    "dynDrift": 0.4
+   }
+  },
+  {
+   "name": "Seasick",
+   "category": "Pitch & Movement",
+   "source": "Pad",
+   "intensity": "Strong",
+   "description": "Wow amplio y lento que llega a marear",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.8,
+    "mix": 0.55,
+    "blur": 0.5,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "pitchInst": 1.0,
+    "dynDrift": 0.6,
+    "aging": 0.4
+   }
+  },
+  {
+   "name": "Detuned Memories",
+   "category": "Pitch & Movement",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "Recuerdos algo desafinados respecto al original, efecto chorus",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.5,
+    "mix": 0.45,
+    "blur": 0.3,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.35,
+    "pitchInst": 0.7,
+    "saturation": 0.3,
+    "temporal": 0,
+    "digital": 0,
+    "maxVoices": 6,
+    "width": 1.6
+   }
+  },
+  {
+   "name": "Flutter Pluck",
+   "category": "Pitch & Movement",
+   "source": "Pluck / guitar",
+   "intensity": "Subtle",
+   "description": "Flutter rápido pensado para plucks y guitarras punteadas",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.4,
+    "mix": 0.4,
+    "blur": 0.1,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.35,
+    "pitchInst": 0.6,
+    "saturation": 0.3,
+    "temporal": 0,
+    "digital": 0,
+    "memSize": 0.3
+   }
+  },
+  {
+   "name": "Sinking Feeling",
+   "category": "Pitch & Movement",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "Cada generación de recuerdos suena un poco más grave",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.65,
+    "mix": 0.5,
+    "blur": 0.3,
+    "profile": "CUSTOM",
+    "aging": 0.5,
+    "pitchInst": 0.8,
+    "saturation": 0.3,
+    "temporal": 0.1,
+    "digital": 0,
+    "dynDrift": 0.12,
+    "maxGens": 10
+   }
+  },
+  {
+   "name": "Wobbly Vinyl",
+   "category": "Pitch & Movement",
+   "source": "Loop",
+   "intensity": "Medium",
+   "description": "Wow sincronizado con el tempo, como un disco descentrado",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.55,
+    "mix": 0.55,
+    "blur": 0.15,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "syncMode": "SYNC",
+    "division": "1/4",
+    "pitchInst": 0.85,
+    "aging": 0.6
+   }
+  },
+  {
+   "name": "Chorus of Ghosts",
+   "category": "Pitch & Movement",
+   "source": "Vocal / pad",
+   "intensity": "Medium",
+   "description": "Varias voces fantasma, cada una con su propio drift",
+   "params": {
+    "amount": 0.7,
+    "backifier": 0.5,
+    "mix": 0.5,
+    "blur": 0.5,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "maxVoices": 7,
+    "pitchInst": 0.7,
+    "dynDrift": 0.15,
+    "width": 1.8
+   }
+  },
+  {
+   "name": "Bent Strings",
+   "category": "Pitch & Movement",
+   "source": "Guitar",
+   "intensity": "Subtle",
+   "description": "Pequeñas curvas de afinación en guitarras",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.45,
+    "mix": 0.4,
+    "blur": 0.15,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.4,
+    "pitchInst": 0.5,
+    "saturation": 0.35,
+    "temporal": 0,
+    "digital": 0,
+    "dynDrift": 0.3
+   }
+  },
+  {
+   "name": "Memory Chop",
+   "category": "Chopped & Fragmented",
+   "source": "Sample",
+   "intensity": "Medium",
+   "description": "Chops sincronizados de recuerdos encima del original",
+   "params": {
+    "amount": 0.65,
+    "backifier": 0.4,
+    "mix": 0.55,
+    "blur": 0.05,
+    "profile": "WARM",
+    "personality": "UNSTABLE",
+    "division": "1/8",
+    "humanize": 0.1,
+    "memSize": 0.45,
+    "crossfade": 5
+   }
+  },
+  {
+   "name": "Fragment Loop",
+   "category": "Chopped & Fragmented",
+   "source": "Loop",
+   "intensity": "Strong",
+   "description": "Fragmentos reordenados en bucle a 1/8",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.45,
+    "mix": 0.65,
+    "blur": 0,
+    "profile": "WARM",
+    "personality": "UNSTABLE",
+    "division": "1/8",
+    "humanize": 0,
+    "randomness": 0.6,
+    "memSize": 0.5,
+    "crossfade": 4
+   }
+  },
+  {
+   "name": "Stuttered Soul",
+   "category": "Chopped & Fragmented",
+   "source": "Vocal / sample",
+   "intensity": "Medium",
+   "description": "Stutters cortos para samples de soul y voces",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.45,
+    "mix": 0.55,
+    "blur": 0.1,
+    "profile": "WARM",
+    "personality": "UNSTABLE",
+    "division": "1/16",
+    "humanize": 0.05,
+    "randomness": 0.3,
+    "memSize": 0.3,
+    "saturation": 0.6,
+    "crossfade": 3
+   }
+  },
+  {
+   "name": "Shuffle Memory",
+   "category": "Chopped & Fragmented",
+   "source": "Any",
+   "intensity": "Strong",
+   "description": "Fragmentos reordenados al azar, sin sincronía",
+   "params": {
+    "amount": 0.7,
+    "backifier": 0.5,
+    "mix": 0.6,
+    "blur": 0.1,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "syncMode": "FREE",
+    "randomness": 0.9,
+    "memSize": 0.5,
+    "temporal": 0.4,
+    "digital": 0.2
+   }
+  },
+  {
+   "name": "Half-Time Ghost",
+   "category": "Chopped & Fragmented",
+   "source": "Drums / loop",
+   "intensity": "Medium",
+   "description": "Fragmentos reproducidos a la mitad de velocidad",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.45,
+    "mix": 0.5,
+    "blur": 0.25,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "pitch": -12,
+    "memSize": 0.5,
+    "aging": 0.6
+   }
+  },
+  {
+   "name": "Vocal Confetti",
+   "category": "Chopped & Fragmented",
+   "source": "Vocal",
+   "intensity": "Strong",
+   "description": "Corta la voz en sílabas que reaparecen dispersas",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.45,
+    "mix": 0.6,
+    "blur": 0.2,
+    "profile": "CUSTOM",
+    "personality": "UNSTABLE",
+    "syncMode": "FREE",
+    "randomness": 0.8,
+    "memSize": 0.35,
+    "maxVoices": 6,
+    "width": 1.7,
+    "aging": 0.4,
+    "pitchInst": 0.35,
+    "saturation": 0.3,
+    "temporal": 0.3,
+    "digital": 0.1
+   }
+  },
+  {
+   "name": "Drum Memory",
+   "category": "Chopped & Fragmented",
+   "source": "Drums",
+   "intensity": "Medium",
+   "description": "Golpes fantasma de batería que vuelven en sync",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.4,
+    "mix": 0.45,
+    "blur": 0.05,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "division": "1/16",
+    "humanize": 0.1,
+    "sensitivity": 0.75,
+    "memSize": 0.15,
+    "crossfade": 3
+   }
+  },
+  {
+   "name": "Puzzle Pieces",
+   "category": "Chopped & Fragmented",
+   "source": "Sample",
+   "intensity": "Subtle",
+   "description": "Pocos fragmentos largos reordenados, muy musical",
+   "params": {
+    "amount": 0.35,
+    "backifier": 0.3,
+    "mix": 0.45,
+    "blur": 0.1,
+    "profile": "WARM",
+    "personality": "UNSTABLE",
+    "division": "1/4",
+    "humanize": 0.05,
+    "randomness": 0.15,
+    "memSize": 0.8,
+    "crossfade": 12
+   }
+  },
+  {
+   "name": "Rapid Recall",
+   "category": "Chopped & Fragmented",
+   "source": "Drums",
+   "intensity": "Strong",
+   "description": "Fragmentos muy cortos a 1/32, como un roll",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.4,
+    "mix": 0.55,
+    "blur": 0,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "division": "1/32",
+    "humanize": 0,
+    "randomness": 0.2,
+    "memSize": 0.15,
+    "crossfade": 2,
+    "temporal": 0.3
+   }
+  },
+  {
+   "name": "Cut-Up Diary",
+   "category": "Chopped & Fragmented",
+   "source": "Sample",
+   "intensity": "Strong",
+   "description": "Collage con trozos de distintas partes del loop",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.5,
+    "mix": 0.6,
+    "blur": 0.15,
+    "profile": "WARM",
+    "personality": "UNSTABLE",
+    "division": "1/8",
+    "randomness": 0.7,
+    "maxMemories": 14,
+    "memSize": 0.4
+   }
+  },
+  {
+   "name": "Warm Harmonics",
+   "category": "Harmonic & Saturated",
+   "source": "Any",
+   "intensity": "Subtle",
+   "description": "Saturación suave que añade armónicos cálidos",
+   "params": {
+    "amount": 0.3,
+    "backifier": 0.4,
+    "mix": 0.35,
+    "blur": 0.1,
+    "profile": "CUSTOM",
+    "aging": 0.35,
+    "saturation": 0.7,
+    "pitchInst": 0.1,
+    "temporal": 0,
+    "digital": 0,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Saturated Memory",
+   "category": "Harmonic & Saturated",
+   "source": "Any",
+   "intensity": "Medium",
+   "description": "Los recuerdos suenan más saturados y densos que la fuente",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.55,
+    "mix": 0.5,
+    "blur": 0.15,
+    "profile": "CUSTOM",
+    "aging": 0.45,
+    "saturation": 1.0,
+    "pitchInst": 0.25,
+    "temporal": 0.1,
+    "digital": 0.05,
+    "outGain": -1.5
+   }
+  },
+  {
+   "name": "Velvet Sample",
+   "category": "Harmonic & Saturated",
+   "source": "Sample",
+   "intensity": "Subtle",
+   "description": "Saturación y suavizado para samples duros o brillantes",
+   "params": {
+    "amount": 0.3,
+    "backifier": 0.45,
+    "mix": 0.35,
+    "blur": 0.15,
+    "profile": "WARM",
+    "aging": 0.75,
+    "saturation": 0.6,
+    "pitchInst": 0.1,
+    "temporal": 0,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Tube Glow",
+   "category": "Harmonic & Saturated",
+   "source": "Vocal / keys",
+   "intensity": "Subtle",
+   "description": "Brillo cálido de válvula para voces y teclados",
+   "params": {
+    "amount": 0.3,
+    "backifier": 0.4,
+    "mix": 0.35,
+    "blur": 0.2,
+    "profile": "CUSTOM",
+    "personality": "ORGANIC",
+    "aging": 0.3,
+    "saturation": 0.75,
+    "pitchInst": 0.15,
+    "temporal": 0,
+    "digital": 0,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Thick Bass Memory",
+   "category": "Harmonic & Saturated",
+   "source": "Bass",
+   "intensity": "Medium",
+   "description": "Saturación con cuerpo en graves y recuerdos discretos",
+   "params": {
+    "amount": 0.35,
+    "backifier": 0.45,
+    "mix": 0.4,
+    "blur": 0,
+    "profile": "CUSTOM",
+    "aging": 0.6,
+    "saturation": 0.85,
+    "pitchInst": 0,
+    "temporal": 0,
+    "digital": 0,
+    "width": 0,
+    "memSize": 0.4,
+    "outGain": -1.5
+   }
+  },
+  {
+   "name": "Burnt Sugar",
+   "category": "Harmonic & Saturated",
+   "source": "Lead / keys",
+   "intensity": "Strong",
+   "description": "Saturación fuerte pero musical, dulce y rota",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.8,
+    "mix": 0.55,
+    "blur": 0.15,
+    "profile": "CUSTOM",
+    "aging": 0.5,
+    "saturation": 1.0,
+    "pitchInst": 0.35,
+    "temporal": 0.25,
+    "digital": 0.2,
+    "outGain": -2
+   }
+  },
+  {
+   "name": "Console Color",
+   "category": "Harmonic & Saturated",
+   "source": "Mix",
+   "intensity": "Subtle",
+   "description": "Carácter de mesa de mezclas para el bus",
+   "params": {
+    "amount": 0.15,
+    "backifier": 0.3,
+    "mix": 0.2,
+    "blur": 0.05,
+    "profile": "CUSTOM",
+    "aging": 0.3,
+    "saturation": 0.65,
+    "pitchInst": 0,
+    "temporal": 0,
+    "digital": 0,
+    "maxVoices": 2,
+    "outGain": -0.5
+   }
+  },
+  {
+   "name": "Harmonic Shadows",
+   "category": "Harmonic & Saturated",
+   "source": "Pad / keys",
+   "intensity": "Medium",
+   "description": "Recuerdos con variación armónica que acompañan a la fuente",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.5,
+    "mix": 0.45,
+    "blur": 0.4,
+    "profile": "DREAMY",
+    "saturation": 0.8,
+    "pitchInst": 0.5,
+    "maxGens": 8
+   }
+  },
+  {
+   "name": "Amber Drive",
+   "category": "Harmonic & Saturated",
+   "source": "Guitar",
+   "intensity": "Medium",
+   "description": "Saturación magnética con algo de drive para guitarras",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.55,
+    "mix": 0.45,
+    "blur": 0.15,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "aging": 0.55,
+    "saturation": 0.9,
+    "pitchInst": 0.3,
+    "outGain": -1.5
+   }
+  },
+  {
+   "name": "Honey Drums",
+   "category": "Harmonic & Saturated",
+   "source": "Drums",
+   "intensity": "Medium",
+   "description": "Batería redondeada y saturada",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.5,
+    "mix": 0.45,
+    "blur": 0.1,
+    "profile": "WARM",
+    "aging": 0.7,
+    "saturation": 0.85,
+    "pitchInst": 0.05,
+    "temporal": 0.1,
+    "memSize": 0.25,
+    "outGain": -1.5
+   }
+  },
+  {
+   "name": "Memory Mutation",
+   "category": "Experimental & Creative",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Colisiones Mutation que convierten los recuerdos en algo nuevo",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.6,
+    "mix": 0.6,
+    "blur": 0.35,
+    "collision": true,
+    "collMode": "MUTATION",
+    "collAmount": 0.7,
+    "collProb": 0.7,
+    "mutation": 0.7,
+    "maxVoices": 6
+   }
+  },
+  {
+   "name": "Time Collapse",
+   "category": "Experimental & Creative",
+   "source": "Loop",
+   "intensity": "Experimental",
+   "description": "Muchas generaciones y colisiones granulares: el tiempo se derrumba",
+   "params": {
+    "amount": 0.85,
+    "backifier": 0.8,
+    "mix": 0.65,
+    "blur": 0.4,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "collision": true,
+    "collMode": "GRANULAR",
+    "collAmount": 0.7,
+    "collProb": 0.6,
+    "maxGens": 12,
+    "maxMemories": 14
+   }
+  },
+  {
+   "name": "Recursive Dreams",
+   "category": "Experimental & Creative",
+   "source": "Pad / vocal",
+   "intensity": "Experimental",
+   "description": "Las colisiones se guardan como recuerdos que generan otros nuevos",
+   "params": {
+    "amount": 0.75,
+    "backifier": 0.6,
+    "mix": 0.6,
+    "blur": 0.7,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "collision": true,
+    "collMode": "BLEND",
+    "collAmount": 0.6,
+    "collProb": 0.6,
+    "saveColl": true,
+    "maxGens": 12,
+    "maxMemories": 14
+   }
+  },
+  {
+   "name": "Granular Garden",
+   "category": "Experimental & Creative",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Colisiones granulares constantes, textura de partículas",
+   "params": {
+    "amount": 0.9,
+    "backifier": 0.5,
+    "mix": 0.6,
+    "blur": 0.5,
+    "profile": "DREAMY",
+    "personality": "UNSTABLE",
+    "collision": true,
+    "collMode": "GRANULAR",
+    "collAmount": 0.8,
+    "collProb": 0.9,
+    "maxVoices": 8,
+    "width": 1.7
+   }
+  },
+  {
+   "name": "Fever Dream",
+   "category": "Experimental & Creative",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Personalidades DREAMY y UNSTABLE llevadas al límite",
+   "params": {
+    "amount": 0.9,
+    "backifier": 0.85,
+    "mix": 0.65,
+    "blur": 0.75,
+    "profile": "DREAMY",
+    "personality": "UNSTABLE",
+    "randomness": 0.9,
+    "pitchInst": 1.0,
+    "dynDrift": 0.5,
+    "maxVoices": 8
+   }
+  },
+  {
+   "name": "Lost Signal",
+   "category": "Experimental & Creative",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Corrupción y cortes extremos, como una transmisión perdida",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.95,
+    "mix": 0.65,
+    "blur": 0.2,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "temporal": 1.0,
+    "digital": 1.0,
+    "lowCut": 0.6,
+    "randomness": 0.8,
+    "outGain": -1.5
+   }
+  },
+  {
+   "name": "Ouroboros",
+   "category": "Experimental & Creative",
+   "source": "Loop",
+   "intensity": "Experimental",
+   "description": "El recuerdo se alimenta de sí mismo hasta el máximo de generaciones",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.75,
+    "mix": 0.6,
+    "blur": 0.3,
+    "profile": "WARM",
+    "maxGens": 12,
+    "maxMemories": 16,
+    "randomness": 0.2,
+    "memSize": 0.6
+   }
+  },
+  {
+   "name": "Alien Choir",
+   "category": "Experimental & Creative",
+   "source": "Vocal",
+   "intensity": "Experimental",
+   "description": "Mutación de afinación sobre voces, coro irreal",
+   "params": {
+    "amount": 0.8,
+    "backifier": 0.6,
+    "mix": 0.6,
+    "blur": 0.65,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "collision": true,
+    "collMode": "MUTATION",
+    "collAmount": 0.6,
+    "collProb": 0.8,
+    "mutation": 1.0,
+    "maxVoices": 7,
+    "width": 1.8
+   }
+  },
+  {
+   "name": "Frozen Moment",
+   "category": "Experimental & Creative",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Pensado para usar con FREEZE: congela un instante y lo hace evolucionar",
+   "params": {
+    "amount": 0.7,
+    "backifier": 0.7,
+    "mix": 0.6,
+    "blur": 0.55,
+    "profile": "DREAMY",
+    "maxGens": 12,
+    "maxMemories": 10,
+    "randomness": 0.6,
+    "collision": true,
+    "collMode": "BLEND",
+    "collProb": 0.4
+   }
+  },
+  {
+   "name": "Entropy",
+   "category": "Experimental & Creative",
+   "source": "Any",
+   "intensity": "Experimental",
+   "description": "Todos los motores al máximo que permiten los límites",
+   "params": {
+    "amount": 1.0,
+    "backifier": 1.0,
+    "mix": 0.7,
+    "blur": 0.8,
+    "profile": "BROKEN",
+    "personality": "UNSTABLE",
+    "collision": true,
+    "collMode": "MUTATION",
+    "collAmount": 1.0,
+    "collProb": 1.0,
+    "mutation": 1.0,
+    "saveColl": true,
+    "maxGens": 12,
+    "maxMemories": 16,
+    "maxVoices": 8,
+    "randomness": 1.0,
+    "aging": 1.0,
+    "pitchInst": 1.0,
+    "saturation": 1.0,
+    "temporal": 1.0,
+    "digital": 1.0,
+    "outGain": -2
+   }
+  },
+  {
+   "name": "Ghost Rhodes",
+   "category": "Instrument & Source",
+   "source": "Rhodes",
+   "intensity": "Medium",
+   "description": "Rhodes con notas fantasma y ondulación de cinta",
+   "params": {
+    "amount": 0.55,
+    "backifier": 0.45,
+    "mix": 0.5,
+    "blur": 0.4,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "pitchInst": 0.6,
+    "aging": 0.6,
+    "memSize": 0.6
+   }
+  },
+  {
+   "name": "Forgotten Vocal",
+   "category": "Instrument & Source",
+   "source": "Vocal",
+   "intensity": "Medium",
+   "description": "Voz con eco de cinta envejecido y fantasmas suaves",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.5,
+    "mix": 0.45,
+    "blur": 0.35,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "division": "1/8",
+    "aging": 0.7,
+    "pitchInst": 0.4,
+    "lowCut": 0.15,
+    "memSize": 0.55
+   }
+  },
+  {
+   "name": "Dusty Drums",
+   "category": "Instrument & Source",
+   "source": "Drums",
+   "intensity": "Medium",
+   "description": "Batería polvorienta: saturación y agudos apagados",
+   "params": {
+    "amount": 0.4,
+    "backifier": 0.6,
+    "mix": 0.45,
+    "blur": 0.1,
+    "profile": "WARM",
+    "aging": 0.8,
+    "saturation": 0.7,
+    "pitchInst": 0.05,
+    "temporal": 0.2,
+    "digital": 0.3,
+    "memSize": 0.2,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Lo-Fi Guitar",
+   "category": "Instrument & Source",
+   "source": "Guitar",
+   "intensity": "Medium",
+   "description": "Guitarra con flutter y calidez de casete",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.55,
+    "mix": 0.45,
+    "blur": 0.2,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "pitchInst": 0.65,
+    "aging": 0.65,
+    "saturation": 0.55,
+    "digital": 0.15
+   }
+  },
+  {
+   "name": "Vintage Sub",
+   "category": "Instrument & Source",
+   "source": "Bass",
+   "intensity": "Subtle",
+   "description": "Graves cálidos sin tocar la afinación, para no desafinar el bajo",
+   "params": {
+    "amount": 0.25,
+    "backifier": 0.4,
+    "mix": 0.3,
+    "blur": 0,
+    "profile": "CUSTOM",
+    "aging": 0.55,
+    "saturation": 0.65,
+    "pitchInst": 0,
+    "temporal": 0,
+    "digital": 0,
+    "width": 0,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Old Hollywood Strings",
+   "category": "Instrument & Source",
+   "source": "Strings",
+   "intensity": "Medium",
+   "description": "Cuerdas con el brillo apagado de una película antigua",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.55,
+    "mix": 0.45,
+    "blur": 0.45,
+    "profile": "WARM",
+    "personality": "DREAMY",
+    "aging": 0.8,
+    "pitchInst": 0.45,
+    "saturation": 0.45,
+    "lowCut": 0.25
+   }
+  },
+  {
+   "name": "Choir Memory",
+   "category": "Instrument & Source",
+   "source": "Choir",
+   "intensity": "Medium",
+   "description": "Coros y voces apiladas con capas atmosféricas",
+   "params": {
+    "amount": 0.6,
+    "backifier": 0.45,
+    "mix": 0.5,
+    "blur": 0.65,
+    "profile": "DREAMY",
+    "personality": "DREAMY",
+    "maxVoices": 6,
+    "memSize": 0.75,
+    "width": 1.5
+   }
+  },
+  {
+   "name": "Smoky Horns",
+   "category": "Instrument & Source",
+   "source": "Horns",
+   "intensity": "Medium",
+   "description": "Vientos con saturación de cinta y algo de eco",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.5,
+    "mix": 0.45,
+    "blur": 0.25,
+    "profile": "WARM",
+    "personality": "ORGANIC",
+    "saturation": 0.75,
+    "aging": 0.6,
+    "pitchInst": 0.3,
+    "outGain": -1
+   }
+  },
+  {
+   "name": "Bell Memories",
+   "category": "Instrument & Source",
+   "source": "Bells / mallets",
+   "intensity": "Subtle",
+   "description": "Campanas y mallets con ecos frágiles",
+   "params": {
+    "amount": 0.5,
+    "backifier": 0.35,
+    "mix": 0.4,
+    "blur": 0.45,
+    "profile": "DREAMY",
+    "personality": "ORGANIC",
+    "aging": 0.4,
+    "pitchInst": 0.35,
+    "memSize": 0.6
+   }
+  },
+  {
+   "name": "Polaroid Synth",
+   "category": "Instrument & Source",
+   "source": "Synth",
+   "intensity": "Medium",
+   "description": "Sintes digitales convertidos en algo analógico y gastado",
+   "params": {
+    "amount": 0.45,
+    "backifier": 0.55,
+    "mix": 0.45,
+    "blur": 0.25,
+    "profile": "WARM",
+    "aging": 0.7,
+    "saturation": 0.6,
+    "pitchInst": 0.55,
+    "temporal": 0.15,
+    "digital": 0.1
+   }
+  }
+ ]
+}
